@@ -2,11 +2,14 @@
 
 import os
 
-ENTRY = (
-    "I'm sorry your keyboard is now a coffee pond, but you left the cup "
-    "exactly where my tail was already going, so really this is a lesson "
-    "in furniture placement."
-)
+# setup: permintaan maaf + kekacauan yang terjadi
+SETUP = "I'm sorry your keyboard is now a coffee pond, "
+# pengalihan salah: cangkirnya memang ditaruh di jalur ekor
+DEFLECTION = "but you left the cup exactly where my tail was already going, "
+# punchline: dibalik jadi pelajaran penataan furnitur
+PUNCHLINE = "so really this is a lesson in furniture placement."
+
+ENTRY = SETUP + DEFLECTION + PUNCHLINE
 
 
 def main() -> None:
